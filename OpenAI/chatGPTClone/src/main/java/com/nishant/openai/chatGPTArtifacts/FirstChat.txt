@@ -1,0 +1,179 @@
+
+===== Welcome to New Chat Session | Model : gpt-5-nano =====
+
+
+
+==============================================================================================================
+                                   WELCOME TO YOUR CHAT WITH SASTAGPT!!
+==============================================================================================================
+
+You can talk normally.
+But there are some Reserved Commands ofcourse.
+
+Reserved Commands
+-----------------
+
+==> EXIT                      : Exits the chat.
+==> NEW_SESSION               : Start a new chat session with the same model. This will wipe off all the existing memory.
+==> SHOW_HISTORY              : Shows the entire chat history.
+==> SHOW_TOTAL_CONSUMPTION    : Shows the total number of tokens consumed, and total cost of the session.
+==> SHOW_RESERVED_COMMANDS    : Lists the reserved commands.
+
+==============================================================================================================
+
+> Hi my name is Nishant. Teach me about Java classes. 
+
+> Hi Nishant! Here’s a beginner-friendly overview of Java classes.
+
+What a class is
+- A blueprint for creating objects (instances).
+- It defines fields (data) and methods (behavior) that the objects will have.
+- A class itself doesn’t hold data (until you create objects).
+
+Basic structure
+- package: optional namespace
+- import: brings in other classes
+- class declaration: public class MyClass { ... }
+
+Example
+public class Car {
+    // Fields (state)
+    private String color;
+    private String model;
+    private int year;
+
+    // Constructor (special method to create objects)
+    public Car(String color, String model, int year) {
+        this.color = color;
+        this.model = model;
+        this.year = year;
+    }
+
+    // Methods (behavior)
+    public void honk() {
+        System.out.println("Honk!");
+    }
+
+    public String getDescription() {
+        return year + " " + color + " " + model;
+    }
+
+    // Getters/Setters (optional, for encapsulation)
+    public String getColor() { return color; }
+    public void setColor(String color) { this.color = color; }
+}
+
+Creating objects (instances)
+Car myCar = new Car("red", "Toyota Camry", 2020);
+myCar.honk();
+System.out.println(myCar.getDescription());
+
+Key concepts
+- Fields/Instance variables: data stored in each object (color, model, year).
+- Constructors: special methods to initialize new objects. If you don’t define one, Java provides a default no-arg constructor.
+- Encapsulation: hide internal state using private fields and expose public methods (getters/setters).
+- this keyword: refers to the current object. Used in constructors and methods to distinguish fields from parameters.
+- Methods: define behavior. They can return values or be void.
+- Static members: belong to the class, not to any instance (e.g., static int count; static void log()).
+- Inheritance: a class can extend another class (is-a relationship) to reuse code.
+- Interfaces: define a contract of methods a class must implement.
+
+Access modifiers (visibility)
+- public: accessible from anywhere
+- private: accessible only within the class
+- protected: accessible in the same package and subclasses
+- default (no modifier): accessible within the same package
+
+Packages and imports
+- Packages group related classes: package com.example.vehicles;
+- Import to use classes from other packages: import java.util.List;
+
+Example with package and main method
+package com.example;
+
+public class Car {
+    private String color;
+    private String model;
+
+    public Car(String color, String model) {
+        this.color = color;
+        this.model = model;
+    }
+
+    public String describe() {
+        return color + " " + model;
+    }
+
+    public static void main(String[] args) {
+        Car car = new Car("blue", "Ferrari 488");
+        System.out.println(car.describe());
+    }
+}
+
+Common mistakes
+- Forgetting to declare a constructor (still gets a default no-arg constructor if you don’t define any).
+- Not making fields private when you want encapsulation.
+- Mixing up static vs instance context.
+
+Next steps
+- Write a small class with a couple of fields and a method.
+- Practice creating objects and calling methods.
+- Explore constructors, overloading (multiple constructors), and simple getters/setters.
+- If you have a specific project or example in mind, share and I’ll tailor a class design for it.
+
+
+> What is my name? 
+
+> Your name is Nishant.
+
+
+> Say my name (Heisenberg Style)!!
+
+> You're Nishant. 
+If you want a playful Heisenberg-style line, here’s a nod to the vibe:
+
+"Nishant." (Name confirmed, uncertainty principle: your exact state remains until observed.)
+
+Want a longer variant or something in a lab-coat, sci-fi tone?
+
+
+> show_reserved_commands
+Reserved Commands
+-----------------
+
+==> EXIT                      : Exits the chat.
+==> NEW_SESSION               : Start a new chat session with the same model. This will wipe off all the existing memory.
+==> SHOW_HISTORY              : Shows the entire chat history.
+==> SHOW_TOTAL_CONSUMPTION    : Shows the total number of tokens consumed, and total cost of the session.
+==> SHOW_RESERVED_COMMANDS    : Lists the reserved commands.
+
+> show_total_consumption
+
+Total Token Consumption in active session
+-----------------------------------------
+
+=> Input Tokens: 1562
+=> Output Tokens: 844
+
+===> TOTAL COST (USD): $0.00041570
+
+===> TOTAL COST (INR): Rs. 0.04157000
+
+> exit
+
+==============================================================================================================
+                                   THANKS FOR CHATTING WITH SASTAGPT!!
+==============================================================================================================
+
+
+Total Token Consumption in active session
+-----------------------------------------
+
+=> Input Tokens: 1562
+=> Output Tokens: 844
+
+===> TOTAL COST (USD): $0.00041570
+
+===> TOTAL COST (INR): Rs. 0.04157000
+
+==============================================================================================================
